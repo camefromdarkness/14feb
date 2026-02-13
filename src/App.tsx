@@ -30,7 +30,7 @@ function App() {
     setTimeout(() => setParticleTrigger(false), 100)
   }
 
-  const handleNoMouseEnter = (e: React.MouseEvent<HTMLButtonElement>) => {
+  const handleNoMouseEnter = () => {
     const randomX = (Math.random() - 0.5) * 200
     const randomY = (Math.random() - 0.5) * 200
     setNoButtonPos({ x: randomX, y: randomY })
